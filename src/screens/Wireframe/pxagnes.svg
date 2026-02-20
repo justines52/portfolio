@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 110" width="620" height="110" style="background:#0a0a0f">
+  <g fill="#ECECEC">
+
+    <!-- P: stem, top bar, mid bar, right bowl -->
+    <rect x="10" y="10" width="13" height="90"/>
+    <rect x="10" y="10" width="45" height="13"/>
+    <rect x="10" y="50" width="45" height="13"/>
+    <rect x="55" y="10" width="13" height="53"/>
+
+    <!-- X: two crossing diagonals -->
+    <polygon points="78,10 94,10 140,100 124,100"/>
+    <polygon points="124,10 140,10 94,100 78,100"/>
+
+    <!-- A: left leg, right leg, crossbar -->
+    <polygon points="152,100 167,100 194,10 180,10"/>
+    <polygon points="220,100 205,100 180,10 194,10"/>
+    <rect x="167" y="57" width="53" height="13"/>
+
+    <!-- G: left stem, top bar, bottom bar, right lower wall, shelf -->
+    <rect x="232" y="10" width="13" height="90"/>
+    <rect x="232" y="10" width="60" height="13"/>
+    <rect x="232" y="87" width="60" height="13"/>
+    <rect x="279" y="50" width="13" height="50"/>
+    <rect x="252" y="50" width="40" height="13"/>
+
+    <!-- N: left stem, right stem, diagonal -->
+    <rect x="305" y="10" width="13" height="90"/>
+    <rect x="368" y="10" width="13" height="90"/>
+    <polygon points="305,10 323,10 381,100 363,100"/>
+
+    <!-- E: stem, top, mid, bottom bars -->
+    <rect x="395" y="10" width="13" height="90"/>
+    <rect x="395" y="10" width="60" height="13"/>
+    <rect x="395" y="50" width="48" height="13"/>
+    <rect x="395" y="87" width="60" height="13"/>
+
+    <!-- S: top bar, upper-left wall, mid bar, lower-right wall, bottom bar -->
+    <rect x="469" y="10" width="60" height="13"/>
+    <rect x="469" y="10" width="13" height="53"/>
+    <rect x="469" y="50" width="60" height="13"/>
+    <rect x="516" y="50" width="13" height="50"/>
+    <rect x="469" y="87" width="60" height="13"/>
+
+  </g>
+</svg>
